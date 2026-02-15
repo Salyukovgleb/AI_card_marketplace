@@ -1,0 +1,17 @@
+.DS_Store
+.git
+.next
+.vscode
+.idea
+node_modules
+coverage
+*.log
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.*
+landing-before.png
+landing-current.png
